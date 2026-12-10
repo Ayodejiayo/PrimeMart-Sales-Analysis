@@ -47,7 +47,7 @@ using a practice dataset.
 - Improve transaction recording and inventory management.
 
 ## Project Files
-- [Excel Workbook](PrimeMart_Retail_Sales_Analysis.xlsx)
+- - [Excel Workbook](PrimeMart_Raw_Sales.xlsx)
 - [Dashboard Image](PrimeMart_Dashboard.png)
 - [Project Report](PrimeMart_Sales_Analysis_Report.docx)
 
